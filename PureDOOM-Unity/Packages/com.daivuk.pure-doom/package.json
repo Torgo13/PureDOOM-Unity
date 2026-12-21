@@ -1,0 +1,16 @@
+{
+  "name": "com.daivuk.pure-doom",
+  "version": "1.0.0",
+  "displayName": "Pure DOOM",
+  "description": "Header only, no dependencies DOOM source port. Designed to run on any devices.",
+  "unity": "6000.0",
+  "documentationUrl": "https://github.com/Daivuk/PureDOOM/blob/master/README.md",
+  "author": {
+    "name": "Daivuk",
+    "url": "https://github.com/Daivuk/"
+  },
+  "dependencies": {
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.ugui": "1.0.0"
+  }
+}
